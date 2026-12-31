@@ -1,5 +1,5 @@
-
 import type { Metadata } from "next";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "E-commerce Admin",
@@ -13,25 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        <header>
-          <h1>My E-commerce Store</h1>
-
-          <nav>
-            <a href="/">Home</a>
-            <a href="/products">Products</a>
-            <a href="/about">About</a>
-          </nav>
-        </header>
-
-        <main>
-          {children}
-        </main>
-
-        <footer>
-          <p>© 2026 My E-commerce Store. All rights reserved.</p>
-        </footer>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
