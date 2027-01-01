@@ -1,6 +1,11 @@
 import styles from "./Brands.module.css";
 
-const brands = ["[Brand name]", "[Brand name]", "[Brand name]", "[Brand name]"];
+const brands = [
+  "[Brand name]", 
+  "[Brand name]", 
+  "[Brand name]", 
+  "[Brand name]"
+];
 
 export default function BrandsPage() {
   return (
