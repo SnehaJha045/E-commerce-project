@@ -1,9 +1,9 @@
 .sidebar {
   box-sizing: border-box;
-  width: 132px;
-  min-width: 132px;
+  width: 112px;
+  min-width: 200px;
   min-height: 100vh;
-  padding: 8px 6px;
+  padding: 6px 5px;
   background: #fff;
   border-right: 1px solid #c9c9c9;
 }
@@ -11,7 +11,7 @@
 .navigation {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .navGroup {
@@ -27,7 +27,7 @@
   border-radius: 3px;
   background: #ededed;
   color: #222;
-  font-size: 11px;
+  font-size: 25px;
   font-weight: 600;
   text-decoration: none;
 }
@@ -36,14 +36,14 @@
   margin: 0;
   padding: 2px 4px;
   color: #26365b;
-  font-size: 10px;
+  font-size: 20px;
   font-weight: 700;
 }
 
 .navList {
   display: flex;
   flex-direction: column;
-  gap: 1px;
+  gap: 0;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -54,7 +54,7 @@
   padding: 4px 7px;
   border-radius: 3px;
   color: #222;
-  font-size: 10px;
+  font-size: 16px;
   line-height: 1.25;
   text-decoration: none;
 }
@@ -65,9 +65,3 @@
   color: #1d4ed8;
 }
 
-@media (max-width: 560px) {
-  .sidebar {
-    width: 116px;
-    min-width: 116px;
-  }
-}
