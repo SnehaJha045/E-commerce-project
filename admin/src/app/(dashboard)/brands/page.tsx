@@ -1,10 +1,10 @@
 import styles from "./Brands.module.css";
 
 const brands = [
-  "[Brand name]", 
-  "[Brand name]", 
-  "[Brand name]", 
-  "[Brand name]"
+  "[Brand name]",
+  "[Brand name]",
+  "[Brand name]",
+  "[Brand name]",
 ];
 
 export default function BrandsPage() {
@@ -23,27 +23,29 @@ export default function BrandsPage() {
 
       <div className={styles.content}>
         <section className={styles.tableCard} aria-label="Brand list">
-          <table className={styles.table}>
-            <thead>
-              <tr>
-                <th scope="col">Brand name</th>
-                <th scope="col">Action</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              {brands.map((brand, index) => (
-                <tr key={`${brand}-${index}`}>
-                  <td>{brand}</td>
-                  <td>
-                    <button className={styles.editButton} type="button">
-                      Edit
-                    </button>
-                  </td>
+          <div className={styles.tableScroll}>
+            <table className={styles.table}>
+              <thead>
+                <tr>
+                  <th scope="col">Brand name</th>
+                  <th scope="col">Action</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+
+              <tbody>
+                {brands.map((brand, index) => (
+                  <tr key={`${brand}-${index}`}>
+                    <td>{brand}</td>
+                    <td>
+                      <button className={styles.editButton} type="button">
+                        Edit
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section className={styles.detailsCard}>
